@@ -74,6 +74,8 @@
 }
 
 :root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -104,8 +106,6 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
 }
 
 .dark {
@@ -176,9 +176,14 @@
   scrollbar-color: #003F5C #003F5C2B;
 }
 
+
 .progress-animate [data-slot="progress-indicator"] {
   transform: translateX(calc(-100% + var(--progress) * 1%));
   animation: progressGrow 2s ease-out;
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
 
 @keyframes progressGrow {
